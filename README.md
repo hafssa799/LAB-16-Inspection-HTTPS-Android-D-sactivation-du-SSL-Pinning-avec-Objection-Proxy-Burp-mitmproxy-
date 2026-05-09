@@ -37,4 +37,9 @@
 
 # Étape 3 — Lancer l’app avec Objection et désactiver le pinning
 
-<img width="537" height="277" alt="image" src="https://github.com/user-attachments/assets/9cb49680-d1b0-4349-a8ed-aafeccf2e179" />
+
+<img width="671" height="76" alt="image" src="https://github.com/user-attachments/assets/e5ea6fe6-d259-49fe-961b-b3903de73b26" />
+
+
+<img width="766" height="509" alt="image" src="https://github.com/user-attachments/assets/7f3fc67b-a3d0-4248-81bd-f0836646dd13" />
+
